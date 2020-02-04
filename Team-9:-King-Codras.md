@@ -1,0 +1,5 @@
+* **Noah Brinton** (Team Leader)
+* **Michael Gadbois** (Secretary)
+* **Kyle O'Leary** (Customer Liaison)
+* **Sean Powell** (Integration Liaison)
+* **Narpavirajan Muralidharan** (Software Engineer)
