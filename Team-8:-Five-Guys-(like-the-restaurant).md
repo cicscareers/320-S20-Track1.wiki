@@ -1,7 +1,7 @@
 # Five Guys (like the restaurant)
 ***Team number: 8***
 
-## Team Members:
+## Team Members
 * **Andy Maldonado** (Team Leader)
 * **Adam Sandhu** (Secretary)
 * **Sean Zheng** (Customer Liason)
