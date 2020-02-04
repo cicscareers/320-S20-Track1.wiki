@@ -4,6 +4,6 @@
 ## Team Members
 * **Andy Maldonado** (Team Leader)
 * **Adam Sandhu** (Secretary)
-* **Sean Zheng** (Customer Liason)
+* **Sean Zeng** (Customer Liason)
 * **Kyle Noring** (Integration Liason)
 * **Gary Wei** (Developer)
