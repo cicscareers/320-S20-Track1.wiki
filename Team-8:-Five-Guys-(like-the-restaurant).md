@@ -1,6 +1,6 @@
 # Five Guys (like the restaurant)
-***Team number: 8***
-***Project Manager:*** Dhruvil Gala
+**Team number:** 8  
+**Project Manager:** *Dhruvil Gala*
 
 ## Team Members
 * **Andy Maldonado** (Team Leader)
