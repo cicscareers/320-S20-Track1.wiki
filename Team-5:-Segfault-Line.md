@@ -1,4 +1,4 @@
-## Lambda Tram
+## Lambda Team
 
 ## Members:
 - **Hadley Pope** (Team Leader)
