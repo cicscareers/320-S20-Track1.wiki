@@ -1,7 +1,12 @@
-1. Matt Hill (Team Leader)
+# Lambda Team
 
-2. Sanjay Rajasekaran (Integration Liaison)
+* Matt Hill (Team Leader)
 
-3. Dat Duong (Customer Liaison)
+* Sanjay Rajasekaran (Integration Liaison)
 
-4. Nhan Le (Secretary)
+* Dat Duong (Customer Liaison)
+
+* Nhan Le (Secretary)
+
+# Project Manager
+Oscar Vidal Rubio
