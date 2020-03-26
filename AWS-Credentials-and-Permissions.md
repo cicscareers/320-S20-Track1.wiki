@@ -1,7 +1,7 @@
 # 5 Guys
 **~~BURGERS and FRIES~~**
 
-## Get start?
+## Getting started?
 1. Go to [AWS Console](https://massit-umass-career-services.signin.aws.amazon.com/console).
 2. Type in your `IAM user name` and `Password` from `.cvs` file we gave you.
 3. ***Be Aware***: these are the password policies you need to pay attention to when you are asked to change the password during 1st-time login.
