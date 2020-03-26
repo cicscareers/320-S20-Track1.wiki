@@ -26,5 +26,5 @@
 | ***5 Guys***                        | Cloud    | *AdministratorAccess*                                                                                            | *None*                                                                                                                                  |
   
   
-The content of Permissions should be as straightforward as it's name. But  
+The content of Permissions should be as straightforward as its name. But  
 * *If there is any issue with credentials or permissions, pls __Slack__ me `@Gary Wei`. glhf*
