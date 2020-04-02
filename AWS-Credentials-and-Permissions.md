@@ -21,7 +21,7 @@
 ## Permissions
 |                 Team                |  Group   |                                                   Permissions                                                    |                                                Remark                                               |
 |-------------------------------------|----------|------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
-| **Big Hero 6 <br> King Codras**     | Frontend | *S3FullAccess <br> APIGatewayInvokeFullAccess <br> APIGatewayPushToCloudWatchLogs <br> CloudFrontReadOnlyAccess* | *None*                                                                                              |
+| **Big Hero 6 <br> King Codras**     | Frontend | *S3FullAccess <br> APIGatewayInvokeFullAccess <br> APIGatewayPushToCloudWatchLogs <br> CloudFrontFullAccess* | *None*                                                                                              |
 | **Segfault Line <br> Team Kakashi** | Lambda   | *LambdaFullAccess <br> S3FullAccess <br> RDSDataFullAccess <br> RoleCreateWithBounds <br> CreatePolicy*          | For information regarding the creation of roles to use with services, please refer to Role Creation |
 | ***5 Guys***                        | Cloud    | *AdministratorAccess*                                                                                            | *None*                                                                                              |
   
