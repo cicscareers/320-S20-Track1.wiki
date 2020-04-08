@@ -1,6 +1,11 @@
 # 5 Guys
 **~~BURGERS and FRIES~~**
 
+*If you need any help with*
+* API Gateway: ***@Kyle Noring***
+* Permissions: ***@Gary Wei @Andrew Maldonado***
+* Database: ***@Agam Sandhu***
+
 ## Getting started?
 1. Go to [AWS Console](https://massit-umass-career-services.signin.aws.amazon.com/console).
 2. Type in your `IAM user name` and `Password` from `.cvs` file we gave you.
