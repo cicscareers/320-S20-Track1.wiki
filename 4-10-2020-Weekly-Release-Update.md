@@ -4,7 +4,7 @@ Hey CICS careers team and others looking to view our progress. Here is informati
 http://t1-s3-us-east-1.s3-website.us-east-1.amazonaws.com/login
 We will be posting weekly updates here for our Friday releases. We are looking forward to getting your feedback!
 
-# **Whats New:**
+# **What's New:**
 
 ## Login
 
