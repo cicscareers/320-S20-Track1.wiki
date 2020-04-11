@@ -50,7 +50,7 @@ Adding bcrypt back in to hash the user information. We also will be rolling out 
 
 ## Sign Up Student
 
-Again, re deploy encryption.
+Again, re deploy encryption. Also add some sort of verification through either spire ID or email to prevent users from keep making new account with fake email addresses. This needs to be negotiated between front end and back end still.
 
 ## Sign Up Supporter
 
