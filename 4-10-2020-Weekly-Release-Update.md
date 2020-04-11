@@ -76,5 +76,4 @@ Will be connected to the database.
 
 Will be changed so that rather than typing in a name, if shows a drop down of the users appointments that they have not yet rated. Again, this will also be connected to the database so the feedback will actually be real. We will also be adding a "My Feedback" page for supporters to view. 
 
-Best, 
-The CS 320 Track 1 Development Team
+# Best, The CS 320 Track 1 Development Team
