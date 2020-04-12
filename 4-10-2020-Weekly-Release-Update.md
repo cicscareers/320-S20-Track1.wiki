@@ -16,7 +16,7 @@ Sign up is also connected to the database. Important note: we had to temporarily
 
 ## Sign Up (Supporter)
 
-We added a pop up window describing the verification process which we would like feedback. Since admin settings has not been created, there is no way to verify as of yet.
+We added a pop up window describing the verification process which we would like feedback on. Since admin settings has not been created, there is no way to verify as of yet.
 
 ## Matching
 
