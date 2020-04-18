@@ -14,3 +14,12 @@ We changed the color to be white by default with maroon text. The buttons were m
 Added an admin settings page that fits with the new UI design. Tags cant be added or deleted yet because they are stored locally and frontend cant edit JSON files.
 
 # Whats Next:
+
+## Fuzzy Filtering
+Right now only supporters with every field correct are shown. We are working on making it so every supporter is always shown, but sorted based on match score (right now great match is just a placeholder for that)
+
+## The database
+The back-end is working out some final issues so we haven't gotten the supporters from the database yet and cant make an appointment in the database. That will be fully up by the Thursday demo
+
+## Switch to AWS Cognito
+We will be switching log in to be handled via AWS Cognito. This means the roles will properly work and signing in as a student/supporter/admin will work as intended
