@@ -13,4 +13,4 @@ We changed the color to be white by default with maroon text. The buttons were m
 ## Admin Settings
 Added an admin settings page that fits with the new UI design. Tags cant be added or deleted yet because they are stored locally and frontend cant edit JSON files.
 
-#Whats Next:
+# Whats Next:
