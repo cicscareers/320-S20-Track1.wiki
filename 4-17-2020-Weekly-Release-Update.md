@@ -1,6 +1,6 @@
 # 4/17/2020 Weekly Release Update
 
-We are back again with another weekly release update for the handshake site. This week we primarily focused on the matching page and redesigning the UI. The site can still be found at http://t1-s3-us-east-1.s3-website.us-east-1.amazonaws.com/ . You can either create a new user or use the credentials: CICS_Careers@umass.edu, CICS$password . We hope you enjoy our changes!
+We are back again with another weekly release update for the ReachOUT site. This week we primarily focused on the matching page and redesigning the UI. The site can still be found at http://t1-s3-us-east-1.s3-website.us-east-1.amazonaws.com/ . You can either create a new user or use the credentials: CICS_Careers@umass.edu, CICS$password . We hope you enjoy our changes!
 
 # Whats New:
 
