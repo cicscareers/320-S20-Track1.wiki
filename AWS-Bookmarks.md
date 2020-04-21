@@ -6,4 +6,4 @@
 * [CloudFront](https://console.aws.amazon.com/cloudfront/home?region=us-east-2#distribution-settings:E27SQXNE43C18Z)
 
 # Release
-* **4/10** [login](http://t1-s3-us-east-1.s3-website.us-east-1.amazonaws.com/login)
+* [login](http://t1-s3-us-east-1.s3-website.us-east-1.amazonaws.com/login)
