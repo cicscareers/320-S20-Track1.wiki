@@ -1,9 +1,13 @@
-* [Console Home](https://us-east-2.console.aws.amazon.com/console/home?region=us-east-2)
-* [S3](https://console.aws.amazon.com/s3/buckets/t1-s3-us-east-1/?region=us-east-1)
-* [RDS](https://us-east-2.console.aws.amazon.com/rds/home?region=us-east-2#database:id=postgres;is-cluster=true)
-* [Lambda Functions](https://us-east-2.console.aws.amazon.com/lambda/home?region=us-east-2#/functions)
-* [API Gateway](https://us-east-2.console.aws.amazon.com/apigateway/home?region=us-east-2#/apis/7jdf878rej/resources/zgbyvb7kf1)
-* [CloudFront](https://console.aws.amazon.com/cloudfront/home?region=us-east-1#distribution-settings:EGSMGROFKR7F8)
+# AWS Consoles
+* [**Console Home**](https://us-east-2.console.aws.amazon.com/console/home?region=us-east-2)
+* [**S3 Bucket**](https://console.aws.amazon.com/s3/home?region=us-east-1)
+  * [**Host**](https://console.aws.amazon.com/s3/buckets/t1-s3-us-east-1/?region=us-east-1) *Hosting the static website*
+  * [**Logs**](https://console.aws.amazon.com/s3/buckets/t1-s3-us-east-log/?region=us-east-1) *Storing CloudFront Logs*
+  * [**Storage**](https://console.aws.amazon.com/s3/buckets/t1-s3-us-east-1-storage/?region=us-east-1) *Storing pictures and resumes*
+* [**RDS**](https://us-east-2.console.aws.amazon.com/rds/home?region=us-east-2#database:id=postgres;is-cluster=true)
+* [**Lambda Functions**](https://us-east-2.console.aws.amazon.com/lambda/home?region=us-east-2#/functions)
+* [**API Gateway**](https://us-east-2.console.aws.amazon.com/apigateway/home?region=us-east-2#/apis/7jdf878rej/resources/zgbyvb7kf1)
+* [**CloudFront**](https://console.aws.amazon.com/cloudfront/home?region=us-east-1#distribution-settings:EGSMGROFKR7F8)
 
 # Release
-* [ReachOUT](https://d2x4ccvbxfwkps.cloudfront.net/)
+* [***ReachOUT***](https://d2x4ccvbxfwkps.cloudfront.net/)
