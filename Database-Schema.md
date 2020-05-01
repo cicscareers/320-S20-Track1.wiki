@@ -7,6 +7,9 @@
 [RDS Console](https://us-east-2.console.aws.amazon.com/rds/home?region=us-east-2#database:id=postgres;is-cluster=true)  
 [DB Schema](https://dbdiagram.io/d/5e97803e39d18f5553fdab5a)
 
+## DB Schema
+
+
 ## Changes
 ### 4/29 6pm
 * college varchar removed from students table
@@ -18,7 +21,7 @@
 * added tags relational table instead of storing the tags as a varchar array
 * hours_before_appointment stores the time (in hours) before an appointment that supporters prefer to get appointments, this is a new field in supporter_preferences_for_students
 * minors have been added to supporter_major_preferences
-* in scheduled_appointments, the tags the student selected for for the appointment are stored in an int array called “selected_tags"
+* in scheduled_appointments, the tags the student selected for the appointment are stored in an int array called “selected_tags"
 * got rid of job_search in students and supporter_preferences_for_students table
 * deleted number of students from appointment_block
 * check duration in supporter_specializations is divisible by 5
