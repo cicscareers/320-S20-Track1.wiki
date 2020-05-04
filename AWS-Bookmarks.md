@@ -9,6 +9,7 @@
 * [**Lambda Functions**](https://us-east-2.console.aws.amazon.com/lambda/home?region=us-east-2#/functions)
 * [**API Gateway**](https://us-east-2.console.aws.amazon.com/apigateway/home?region=us-east-2#/apis/7jdf878rej/resources/zgbyvb7kf1)
 * [**CloudFront**](https://console.aws.amazon.com/cloudfront/home?region=us-east-1#distribution-settings:EGSMGROFKR7F8)
+* [**Cognito**](https://us-east-2.console.aws.amazon.com/cognito/users/?region=us-east-2#/pool/us-east-2_TOeWJwIy0/details?_k=9t67ph)
 
 # Release
 * [***ReachOUT***](https://d2x4ccvbxfwkps.cloudfront.net/)
